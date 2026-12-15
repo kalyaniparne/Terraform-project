@@ -36,7 +36,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-
       - name: Azure login with OIDC
         uses: azure/login@v2
         with:
